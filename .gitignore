@@ -1,0 +1,12 @@
+# Settings with DB credentials (.env.example is the committed template)
+.env
+
+# Run logs (also copied into each run folder)
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
